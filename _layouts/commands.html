@@ -3,41 +3,31 @@ layout: default
 title: Commands
 ---
 
-{% include lang.html %}
-
-{% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
-
 <h1>Commands</h1>
 
 <table>
-  <thead>
-    <tr>
-      <th>Name</th>
-      <th>Authorised</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    {% for command in site.data.commands %}
-    <tr>
-      <td>
-        {% capture name %}{{ command.name }}{% endcapture %} {% assign name =
-        name | replace: "[player category]", "<a href="#player-categories"
-          >[player category]</a
-        >" | replace: "[team category]", "<a href="#team-categories"
-          >[team category]</a
-        >" | replace: "[superlative category]", "<a
-          href="#superlative-categories"
-          >[superlative category]</a
-        >" | replace: "[subevent category]", "<a href="#subevent-categories"
-          >[subevent category]</a
-        >" %} {{ name }}
-      </td>
-      <td>{{ command.authorised }}</td>
-      <td>{{ command.description }}</td>
-    </tr>
-    {% endfor %}
-  </tbody>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Authorised</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for command in site.data.commands %}
+        <tr>
+            <td>
+                {% capture name %}{{ command.name }}{% endcapture %}
+                {% assign name = name | replace: "[player category]", "<a href='#player-categories'>[player category]</a>" | replace: "[team category]", "<a href='#team-categories'>[team category]</a>" | replace: "[superlative category]", "<a href='#superlative-categories'>[superlative category]</a>" | replace: "[subevent category]", "<a href='#subevent-categories'>[subevent category]</a>" %}
+                {{ name }}
+            </td>
+            <td>{{ command.authorised }}</td>
+            <td>
+                {{ command.description }}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
 </table>
 
 <style>
@@ -49,7 +39,7 @@ title: Commands
     display: inline;
   }
   .category-list li:not(:last-child)::after {
-    content: ", ";
+    content: ', ';
   }
 </style>
 
