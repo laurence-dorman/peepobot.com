@@ -1,16 +1,77 @@
 [
-    {"name": "!stats [player]", "authorised": "Everyone", "description": "Returns general stats for a player"},
-    {"name": "![player category] [player]", "authorised": "Everyone", "description": "Returns [player category] stats for a player, e.g. !kills, !deaths, !gunpowder"},
-    {"name": "!combatlog [player]", "authorised": "Everyone", "description": "Returns the latest combat log entry for a player"},
-    {"name": "!top [player category]", "authorised": "Everyone", "description": "Returns the top 3 players in a category"},
-    {"name": "!bottom [player category]", "authorised": "Everyone", "description": "Returns the bottom 3 players in a category"},
-    {"name": "!parkour [player]", "authorised": "Everyone", "description": "Returns the parkour stats for a player"},
-    {"name": "!teams [team category]", "authorised": "Everyone", "description": "Returns the stats in order for each team in [category]"},
-    {"name": "!teamsonline", "authorised": "Everyone", "description": "Returns the number of members online per team"},
-    {"name": "!tags", "authorised": "Everyone", "description": "Returns the amount of tags each team has"},
-    {"name": "!online [player]", "authorised": "Everyone", "description": "Returns if the player is on the server or not"},
-    {"name": "!superlatives [superlative category]", "authorised": "Everyone", "description": "Returns the top 3 teams in a superlative category"},
-    {"name": "!superlatives", "authorised": "Everyone", "description": "Returns the #1 team in each superlative category"},
-    {"name": "!subevent [subevent category]", "authorised": "Moderators", "description": "Subscribes the channel to realtime event updates in that category"},
-    {"name": "!unsubevent [subevent category]", "authorised": "Moderators", "description": "Unsubscribes the channel from realtime event updates in that category"}
+    {
+        "name": "!stats [player]",
+        "authorised": "Everyone",
+        "description": "Returns general stats for a player"
+    },
+    {
+        "name": "![player category] [player]",
+        "authorised": "Everyone",
+        "description": "Returns [player category] stats for a player, e.g. !kills, !deaths, !gunpowder"
+    },
+    {
+        "name": "!combatlog [player]",
+        "authorised": "Everyone",
+        "description": "Returns the latest combat log entry for a player"
+    },
+    {
+        "name": "!top [player category]",
+        "authorised": "Everyone",
+        "description": "Returns the top 3 players in a category"
+    },
+    {
+        "name": "!bottom [player category]",
+        "authorised": "Everyone",
+        "description": "Returns the bottom 3 players in a category"
+    },
+    {
+        "name": "!parkour [player]",
+        "authorised": "Everyone",
+        "description": "Returns the parkour stats for a player"
+    },
+    {
+        "name": "!teams [team category]",
+        "authorised": "Everyone",
+        "description": "Returns the stats in order for each team in [category]"
+    },
+    {
+        "name": "!teamsonline",
+        "authorised": "Everyone",
+        "description": "Returns the number of members online per team"
+    },
+    {
+        "name": "!tags",
+        "authorised": "Everyone",
+        "description": "Returns the amount of tags each team has"
+    },
+    {
+        "name": "!online [player]",
+        "authorised": "Everyone",
+        "description": "Returns if the player is on the server or not"
+    },
+    {
+        "name": "!superlatives [superlative category]",
+        "authorised": "Everyone",
+        "description": "Returns the top 3 teams in a superlative category"
+    },
+    {
+        "name": "!superlatives",
+        "authorised": "Everyone",
+        "description": "Returns the #1 team in each superlative category"
+    },
+    {
+        "name": "!subevent [subevent category]",
+        "authorised": "Moderators",
+        "description": "Subscribes the channel to realtime event updates in that category"
+    },
+    {
+        "name": "!unsubevent [subevent category]",
+        "authorised": "Moderators",
+        "description": "Unsubscribes the channel from realtime event updates in that category"
+    },
+    {
+        "name": "!highlight [player]",
+        "authorised": "Everyone",
+        "description": "Returns the top highlight clip for a player from the past 24 hours"
+    }
 ]
