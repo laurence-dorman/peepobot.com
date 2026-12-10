@@ -3,6 +3,10 @@ layout: default
 title: Realtime Stats
 ---
 
+{% include lang.html %}
+
+{% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
+
 <h1>Realtime Stats</h1>
 
 <p>
