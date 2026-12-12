@@ -73,5 +73,10 @@
         "name": "!highlight [player]",
         "authorised": "Everyone",
         "description": "Returns the top highlight clip for a player from the past 24 hours"
+    },
+    {
+        "name": "!killfeed [player]",
+        "authorised": "Everyone",
+        "description": "Returns info for the 3 most recent kills for a player"
     }
 ]
