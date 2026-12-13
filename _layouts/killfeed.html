@@ -7,6 +7,44 @@ title: Killfeed Overlay
 
 <p>Add the Rust Rivals killfeed to your stream using an OBS Browser Source.</p>
 
+<h2>Live preview</h2>
+
+<p>
+  This preview generates random example kills so you can see the overlay in
+  action without waiting for real server events. It does not use your OBS
+  connection or require a streamer name.
+</p>
+
+<div class="killfeed-preview">
+  <iframe
+    src="https://killfeed.peepobot.com/?test=1&amp;player=TestPlayer&amp;fade_time=20&amp;team=true&amp;distance=false&amp;align=right"
+    title="Rust killfeed test preview"
+    width="720"
+    height="260"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+  ></iframe>
+</div>
+
+<style>
+  .killfeed-preview {
+    max-width: 100%;
+    overflow-x: auto;
+    border-radius: 0.5rem;
+    background: #252a30;
+    line-height: 0;
+  }
+
+  .killfeed-preview iframe {
+    display: block;
+    width: 720px;
+    height: 260px;
+    max-width: 100%;
+    border: 0;
+    background: transparent;
+  }
+</style>
+
 <h2>Set up in OBS</h2>
 
 <ol>
