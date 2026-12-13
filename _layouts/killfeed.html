@@ -1,0 +1,80 @@
+---
+layout: default
+title: Killfeed Overlay
+---
+
+<h1>Killfeed Overlay</h1>
+
+<p>
+  Add the Rust killfeed to your stream using an OBS Browser Source. Feel free to
+  pass these instructions along to any streamers you mod for.
+</p>
+
+<h2>Set up in OBS</h2>
+
+<ol>
+  <li>In OBS, add a new <strong>Browser</strong> source.</li>
+  <li>Give it a name, such as <strong>Rust Killfeed</strong>.</li>
+  <li>Enter the URL below, replacing <code>STREAMER_NAME</code> with the streamer's in-game name.</li>
+  <li>Set the width and height to the recommended dimensions.</li>
+</ol>
+
+<h3>Browser Source settings</h3>
+
+<ul>
+  <li><strong>URL:</strong> <code>https://killfeed.peepobot.com/?player=STREAMER_NAME&amp;fade_time=20&amp;team=true&amp;distance=false&amp;align=right</code></li>
+  <li><strong>Width:</strong> <code>720</code></li>
+  <li><strong>Height:</strong> <code>260</code></li>
+</ul>
+
+<blockquote class="prompt-tip">
+  <p>
+    The settings below are optional. You can leave them out of the URL to use
+    their default values, or change them to customise the killfeed.
+  </p>
+</blockquote>
+
+<h2>URL options</h2>
+
+<ul>
+  <li>
+    <strong><code>player</code></strong> — The streamer's in-game player name.
+    Their kills are highlighted with a red outline, their teammates are shown
+    in blue, and other players are shown in orange. If omitted, all players
+    are shown in blue.
+  </li>
+  <li>
+    <strong><code>fade_time</code></strong> — How many seconds an event stays
+    visible before it fades out. For example, <code>fade_time=20</code> fades
+    events after 20 seconds. If omitted, events do not fade out.
+  </li>
+  <li>
+    <strong><code>team</code></strong> — Whether to display team names before
+    player names. Use <code>true</code> or <code>false</code>. Default:
+    <code>true</code>.
+  </li>
+  <li>
+    <strong><code>distance</code></strong> — Whether to display the kill
+    distance. Use <code>true</code> or <code>false</code>. Default:
+    <code>false</code>.
+  </li>
+  <li>
+    <strong><code>align</code></strong> — Which side the killfeed is aligned
+    to. Use <code>right</code> or <code>left</code>. Default:
+    <code>right</code>.
+  </li>
+</ul>
+
+<h2>Example</h2>
+
+<p>Example configuration for <strong>trausi</strong>:</p>
+
+<p>
+  <a href="https://killfeed.peepobot.com/?player=trausi&amp;fade_time=20&amp;team=true&amp;distance=false&amp;align=right" target="_blank" rel="noopener">
+    Open trausi's killfeed overlay
+  </a>
+</p>
+
+<p>
+  <code>https://killfeed.peepobot.com/?player=trausi&amp;fade_time=20&amp;team=true&amp;distance=false&amp;align=right</code>
+</p>
